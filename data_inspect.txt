@@ -1,0 +1,63 @@
+SHAPE: (200, 18)
+COLUMNS:
+  Fever | dtype=int64 | nunique=2 | nulls=0
+  Cough | dtype=int64 | nunique=2 | nulls=0
+  Cold | dtype=int64 | nunique=2 | nulls=0
+  Headache | dtype=int64 | nunique=2 | nulls=0
+  Body Pain | dtype=int64 | nunique=2 | nulls=0
+  Stomach Pain | dtype=int64 | nunique=2 | nulls=0
+  Acidity | dtype=int64 | nunique=2 | nulls=0
+  Indigestion | dtype=int64 | nunique=2 | nulls=0
+  Vomiting | dtype=int64 | nunique=2 | nulls=0
+  Diarrhea | dtype=int64 | nunique=2 | nulls=0
+  Stress | dtype=int64 | nunique=2 | nulls=0
+  Fatigue | dtype=int64 | nunique=2 | nulls=0
+  Skin Rash | dtype=int64 | nunique=2 | nulls=0
+  Joint Pain | dtype=int64 | nunique=2 | nulls=0
+  Sleep Hours | dtype=int64 | nunique=2 | nulls=0
+  Smoking | dtype=int64 | nunique=2 | nulls=0
+  Alcohol | dtype=int64 | nunique=2 | nulls=0
+  Recommend Herbs | dtype=object | nunique=35 | nulls=0
+TARGET COLUMN: Recommend Herbs
+TARGET VALUES:
+Recommend Herbs
+Dry Ginger (Shunthi), Coriander Seeds (Dhanyaka), Bishop's Weed (Ajwain), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)         6
+Ginger (Ardraka), Dry Ginger (Shunthi), Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Honey (Madhu), Lemon (Nimbuka)                             6
+Holy Basil (Tulsi), Turmeric (Haridra), Dry Ginger (Shunthi), Amla (Amalaki), Honey (Madhu)                                                            6
+Holy Basil (Tulsi), Amla (Amalaki), Triphala (Triphala), Turmeric (Haridra), Dry Ginger (Shunthi), Honey (Madhu), Lemon (Nimbuka)                      6
+Cumin (Jeeraka), Ginger (Ardraka), Amla (Amalaki), Triphala (Triphala), Honey (Madhu), Bishop's Weed (Ajwain)                                          6
+Ginger (Ardraka), Coriander Seeds (Dhanyaka), Bishop's Weed (Ajwain), Rock Salt (Saindhava Lavana), Honey (Madhu)                                      6
+Holy Basil (Tulsi), Long Pepper (Pippali), Dry Ginger (Shunthi), Honey (Madhu), Turmeric (Haridra)                                                     6
+Cumin (Jeeraka), Coriander Seeds (Dhanyaka), Amla (Amalaki), Dry Ginger (Shunthi), Rock Salt (Saindhava Lavana), Honey (Madhu)                         6
+Turmeric (Haridra), Dry Ginger (Shunthi), Amla (Amalaki), Triphala (Triphala), Black Pepper (Maricha), Honey (Madhu)                                   6
+Holy Basil (Tulsi), Ginger (Ardraka), Long Pepper (Pippali), Black Pepper (Maricha), Amla (Amalaki), Honey (Madhu)                                     6
+Cumin (Jeeraka), Amla (Amalaki), Coriander Seeds (Dhanyaka), Lemon (Nimbuka), Honey (Madhu), Rock Salt (Saindhava Lavana)                              6
+Holy Basil (Tulsi), Long Pepper (Pippali), Dry Ginger (Shunthi), Black Pepper (Maricha), Turmeric (Haridra), Honey (Madhu), Ginger (Ardraka)           6
+Holy Basil (Tulsi), Cumin (Jeeraka), Amla (Amalaki), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)                                                  6
+Cumin (Jeeraka), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Bishop's Weed (Ajwain), Rock Salt (Saindhava Lavana), Honey (Madhu), Lemon (Nimbuka)    6
+Holy Basil (Tulsi), Amla (Amalaki), Triphala (Triphala), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)                                            6
+Cumin (Jeeraka), Amla (Amalaki), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)                       6
+Holy Basil (Tulsi), Dry Ginger (Shunthi), Turmeric (Haridra), Honey (Madhu), Lemon (Nimbuka)                                                           6
+Holy Basil (Tulsi), Dry Ginger (Shunthi), Amla (Amalaki), Lemon (Nimbuka), Honey (Madhu)                                                               6
+Dry Ginger (Shunthi), Ginger (Ardraka), Coriander Seeds (Dhanyaka), Bishop's Weed (Ajwain), Honey (Madhu), Lemon (Nimbuka)                             6
+Holy Basil (Tulsi), Dry Ginger (Shunthi), Black Pepper (Maricha), Long Pepper (Pippali), Turmeric (Haridra), Honey (Madhu)                             6
+Dry Ginger (Shunthi), Ginger (Ardraka), Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Honey (Madhu)                                              6
+Holy Basil (Tulsi), Ginger (Ardraka), Black Pepper (Maricha), Long Pepper (Pippali), Dry Ginger (Shunthi), Honey (Madhu)                               6
+Holy Basil (Tulsi), Dry Ginger (Shunthi), Long Pepper (Pippali), Black Pepper (Maricha), Amla (Amalaki), Turmeric (Haridra), Honey (Madhu)             6
+Holy Basil (Tulsi), Ginger (Ardraka), Black Pepper (Maricha), Dry Ginger (Shunthi), Turmeric (Haridra), Honey (Madhu)                                  6
+Holy Basil (Tulsi), Amla (Amalaki), Triphala (Triphala), Honey (Madhu), Turmeric (Haridra)                                                             6
+Dry Ginger (Shunthi), Turmeric (Haridra), Black Pepper (Maricha), Triphala (Triphala), Amla (Amalaki), Long Pepper (Pippali)                           5
+Dry Ginger (Shunthi), Turmeric (Haridra), Black Pepper (Maricha), Long Pepper (Pippali), Amla (Amalaki), Triphala (Triphala)                           5
+Neem (Nimba), Turmeric (Haridra), Holy Basil (Tulsi), Amla (Amalaki), Aloe Vera (Kumari), Honey (Madhu)                                                5
+Neem (Nimba), Turmeric (Haridra), Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha)                                                           5
+Dry Ginger (Shunthi), Turmeric (Haridra), Black Pepper (Maricha), Triphala (Triphala), Amla (Amalaki)                                                  5
+Turmeric (Haridra), Dry Ginger (Shunthi), Black Pepper (Maricha), Amla (Amalaki), Ginger (Ardraka)                                                     5
+Neem (Nimba), Turmeric (Haridra), Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu)                                              5
+Turmeric (Haridra), Dry Ginger (Shunthi), Black Pepper (Maricha), Amla (Amalaki), Triphala (Triphala), Honey (Madhu)                                   5
+Dry Ginger (Shunthi), Turmeric (Haridra), Amla (Amalaki), Triphala (Triphala), Holy Basil (Tulsi), Honey (Madhu)                                       5
+Neem (Nimba), Turmeric (Haridra), Aloe Vera (Kumari), Holy Basil (Tulsi), Amla (Amalaki), Lemon (Nimbuka)                                              5
+FIRST 3 ROWS:
+   Fever  Cough  Cold  Headache  Body Pain  Stomach Pain  Acidity  Indigestion  Vomiting  Diarrhea  Stress  Fatigue  Skin Rash  Joint Pain  Sleep Hours  Smoking  Alcohol                                                                                                                                 Recommend Herbs
+0      0      0     0         0          1             0        0            0         0         0       0        1          0           1            0        1        0                    Dry Ginger (Shunthi), Turmeric (Haridra), Black Pepper (Maricha), Triphala (Triphala), Amla (Amalaki), Long Pepper (Pippali)
+1      1      0     0         0          0             1        0            1         1         1       0        1          0           0            0        0        1  Dry Ginger (Shunthi), Coriander Seeds (Dhanyaka), Bishop's Weed (Ajwain), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)
+2      0      0     0         0          1             0        0            0         0         0       0        1          0           1            1        0        1                    Dry Ginger (Shunthi), Turmeric (Haridra), Black Pepper (Maricha), Triphala (Triphala), Amla (Amalaki), Long Pepper (Pippali)

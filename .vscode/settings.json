@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\Hp\\Aore-3.14-64\\python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}",
+    "c:\\Users\\Hp\\OneDrive\\Desktop\\ML\\ayurvedic_herb_recommender",
+    "C:\\Users\\Hp\\Aore-3.14-64\\Lib\\site-packages"
+  ],
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.diagnosticSeverityOverrides": {}
+}

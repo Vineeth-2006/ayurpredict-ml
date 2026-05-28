@@ -1,0 +1,30 @@
+Fever
+Cough
+Cold
+Headache
+Body Pain
+Stomach Pain
+Acidity
+Indigestion
+Vomiting
+Diarrhea
+Stress
+Fatigue
+Skin Rash
+Joint Pain
+Sleep Hours
+Smoking
+Alcohol
+Respiratory_Score
+Digestive_Score
+Pain_Score
+Wellness_Score
+Total_Symptom_Count
+Lifestyle_Burden
+Smoking_x_Respiratory
+Alcohol_x_Digestive
+PoorSleep_x_Wellness
+Is_High_Severity
+Is_Digestive_Primary
+Is_Respiratory_Primary
+Has_Lifestyle_Risk

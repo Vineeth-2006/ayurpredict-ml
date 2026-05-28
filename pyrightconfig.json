@@ -1,0 +1,12 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "src",
+      "extraPaths": [".."]
+    }
+  ],
+  "extraPaths": ["."],
+  "pythonVersion": "3.14",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false
+}

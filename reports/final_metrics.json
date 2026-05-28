@@ -1,0 +1,16 @@
+{
+    "Random Forest": {
+        "Accuracy": 0.9487179487179487,
+        "F1_Macro": 0.9434343434343434,
+        "F1_Weighted": 0.9418803418803419
+    },
+    "XGBoost": {
+        "Accuracy": 0.10256410256410256,
+        "F1_Macro": 0.024915824915824916,
+        "F1_Weighted": 0.06324786324786325
+    },
+    "Winner_Evaluation": {
+        "Algorithm": "Random Forest",
+        "F1_Macro_Margin": 0.9185185185185185
+    }
+}

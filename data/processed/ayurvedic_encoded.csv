@@ -1,0 +1,193 @@
+Fever,Cough,Cold,Headache,Body Pain,Stomach Pain,Acidity,Indigestion,Vomiting,Diarrhea,Stress,Fatigue,Skin Rash,Joint Pain,Sleep Hours,Smoking,Alcohol,Respiratory_Score,Digestive_Score,Pain_Score,Wellness_Score,Total_Symptom_Count,Lifestyle_Burden,Smoking_x_Respiratory,Alcohol_x_Digestive,PoorSleep_x_Wellness,Is_High_Severity,Is_Digestive_Primary,Is_Respiratory_Primary,Has_Lifestyle_Risk,Recommend Herbs,target
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Triphala (Triphala), Turmeric (Haridra)",9
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,1,2,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Triphala (Triphala), Turmeric (Haridra)",9
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,1,1,1,3,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Triphala (Triphala), Turmeric (Haridra)",9
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Triphala (Triphala), Turmeric (Haridra)",9
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Triphala (Triphala), Turmeric (Haridra)",9
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,1,2,0,0,1,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha), Neem (Nimba), Turmeric (Haridra)",0
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha), Neem (Nimba), Turmeric (Haridra)",0
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha), Neem (Nimba), Turmeric (Haridra)",0
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha), Neem (Nimba), Turmeric (Haridra)",0
+0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,1,2,0,0,0,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Black Pepper (Maricha), Neem (Nimba), Turmeric (Haridra)",0
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,2,2,1,0,0,2,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",1
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,2,2,2,0,0,2,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",1
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,2,2,2,0,0,2,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",1
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,2,2,3,0,0,2,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",1
+0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,0,0,1,2,1,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Dry Ginger (Shunthi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",1
+0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,2,2,1,0,0,2,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Lemon (Nimbuka), Neem (Nimba), Turmeric (Haridra)",3
+0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,2,2,2,0,0,2,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Lemon (Nimbuka), Neem (Nimba), Turmeric (Haridra)",3
+0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,1,0,0,0,1,2,1,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Lemon (Nimbuka), Neem (Nimba), Turmeric (Haridra)",3
+0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,0,0,0,0,1,2,1,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Lemon (Nimbuka), Neem (Nimba), Turmeric (Haridra)",3
+0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,1,0,0,0,1,2,2,0,0,0,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Lemon (Nimbuka), Neem (Nimba), Turmeric (Haridra)",3
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,3,2,1,0,0,3,0,0,0,0,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,3,2,2,0,0,3,0,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0,3,2,2,0,0,3,0,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,1,0,0,0,2,2,1,0,0,0,0,0,0,0,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,0,2,2,1,0,0,0,0,0,0,0,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,0,2,2,2,0,0,0,0,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",21
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,1,0,0,0,1,3,3,2,0,0,3,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",18
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0,1,2,3,0,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",18
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,1,0,0,1,2,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",18
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,0,0,0,1,2,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",18
+0,0,0,0,0,0,0,0,0,0,1,1,0,1,1,1,1,0,0,1,2,3,2,0,0,0,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",18
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,2,2,1,0,0,2,0,0,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,1,0,2,2,2,0,1,2,0,0,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,1,0,1,0,2,2,3,0,1,2,0,0,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,1,0,1,2,0,0,0,0,0,0,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,0,1,0,1,2,1,0,1,0,0,0,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,0,1,0,1,2,1,0,0,0,0,0,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Ginger (Ardraka), Honey (Madhu), Rock Salt (Saindhava Lavana)",26
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,2,0,2,3,1,0,0,2,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,2,0,2,3,2,0,2,2,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,2,0,2,3,2,0,0,2,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,1,0,2,0,2,3,3,0,2,2,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,2,0,1,3,0,0,0,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,1,0,2,0,1,3,1,0,2,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,2,2,1,0,0,2,0,0,0,0,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,1,0,2,2,2,0,1,2,0,0,0,1,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,0,1,0,2,2,3,0,1,2,0,0,0,1,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,2,0,0,0,0,0,0,0,0,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,1,0,0,1,0,1,2,1,0,0,0,0,0,0,0,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,1,1,0,1,0,1,2,2,0,1,0,0,0,0,1,"Amla (Amalaki), Bishop's Weed (Ajwain), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Triphala (Triphala)",4
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,2,0,1,2,2,0,0,1,0,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,2,0,1,2,3,0,2,1,0,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,1,0,2,0,0,2,1,0,2,0,0,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,0,0,2,0,0,2,1,0,0,0,0,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,1,1,0,2,0,0,2,2,0,2,0,0,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu)",23
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,3,0,1,3,2,0,3,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0,3,0,1,3,2,0,0,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1,1,0,3,0,1,3,3,0,3,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,3,0,0,3,0,0,0,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,1,0,0,3,0,0,3,1,0,0,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,1,1,0,3,0,0,3,2,0,3,0,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka)",24
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,3,0,1,3,1,0,0,1,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,3,0,1,3,2,0,0,1,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,3,0,0,3,0,0,0,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,0,1,0,3,0,0,3,1,0,3,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,1,0,0,3,0,0,3,1,0,0,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,0,0,0,0,0,0,1,1,1,0,3,0,0,3,2,0,3,0,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Rock Salt (Saindhava Lavana)",12
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,4,0,1,4,1,0,0,1,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1,0,4,0,1,4,2,0,4,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0,0,4,0,1,4,2,0,0,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,1,0,4,0,1,4,3,0,4,1,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1,0,4,0,0,4,1,0,4,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,0,1,1,1,1,0,0,0,0,0,1,1,1,0,4,0,0,4,2,0,4,0,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",22
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Turmeric (Haridra)",5
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,2,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Turmeric (Haridra)",5
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,2,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Turmeric (Haridra)",5
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,3,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Turmeric (Haridra)",5
+0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Turmeric (Haridra)",5
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,1,2,2,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,1,0,0,2,1,2,3,0,0,1,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,2,0,2,1,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0,2,0,2,2,0,0,0,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,2,2,1,0,0,2,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1,2,2,2,0,0,2,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,2,2,2,0,0,2,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,1,2,2,3,0,0,2,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,1,0,0,1,1,2,1,0,0,0,0,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,1,0,0,1,1,2,2,0,0,0,0,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,2,2,3,1,0,0,2,1,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,0,0,2,2,3,2,0,0,2,1,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,1,0,0,0,2,2,3,2,0,0,2,1,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,1,0,0,2,1,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,0,1,0,0,0,0,0,0,1,0,1,1,1,1,0,0,2,1,3,2,0,0,0,1,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Long Pepper (Pippali), Triphala (Triphala), Turmeric (Haridra)",8
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,2,0,0,1,0,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,3,0,0,1,0,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,0,1,2,0,0,0,0,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",16
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,1,3,3,2,0,0,3,1,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1,3,3,2,0,0,3,1,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,1,3,3,3,0,0,3,1,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,1,2,3,0,0,0,0,1,0,0,0,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0,1,2,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,1,1,0,0,1,2,3,2,0,0,0,1,0,0,1,"Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",20
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,1,2,3,1,0,0,2,1,0,0,0,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,1,1,2,3,2,0,1,2,1,0,0,1,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,1,1,0,1,1,2,3,3,0,1,2,1,0,0,1,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,0,1,1,1,3,0,0,0,0,1,0,0,0,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,0,1,0,1,1,1,3,1,0,1,0,1,0,0,0,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,0,0,1,0,0,1,0,0,0,1,1,0,0,1,1,1,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Cumin (Jeeraka), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka)",15
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,1,1,3,1,0,0,1,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",11
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,2,1,1,3,2,0,2,1,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",14
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,2,1,1,3,2,0,0,1,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",11
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,2,1,1,3,3,0,2,1,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",14
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,2,1,0,3,0,0,0,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",11
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,1,0,2,1,0,3,1,0,2,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Honey (Madhu), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",11
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,2,1,0,3,1,0,0,0,1,1,0,0,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",13
+0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,1,1,0,2,1,0,3,2,0,2,0,1,1,0,1,"Amla (Amalaki), Coriander Seeds (Dhanyaka), Cumin (Jeeraka), Dry Ginger (Shunthi), Lemon (Nimbuka), Rock Salt (Saindhava Lavana)",13
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,2,3,4,1,0,0,3,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,2,3,4,2,0,0,3,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,0,1,1,0,0,2,3,4,3,0,0,3,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,2,2,4,0,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,0,2,2,4,1,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,0,0,1,1,0,0,0,0,0,1,1,0,0,1,1,1,0,0,2,2,4,2,0,0,0,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Triphala (Triphala), Turmeric (Haridra)",17
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,2,0,0,1,0,0,0,1,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,2,1,0,1,0,0,0,1,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,3,1,0,1,0,0,0,1,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",32
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,2,0,0,2,3,2,0,0,2,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,2,3,2,2,0,2,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1,2,0,0,2,3,3,2,0,2,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,2,0,0,1,3,0,0,0,0,1,0,1,0,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,1,0,2,0,0,1,3,1,2,0,0,1,0,1,0,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,1,1,2,0,0,1,3,2,2,0,0,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",10
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,2,0,1,2,4,1,0,0,2,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,1,2,0,1,2,4,2,0,0,2,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,1,1,2,0,1,2,4,3,2,0,2,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,2,0,1,1,4,0,0,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,1,0,2,0,1,1,4,1,2,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,1,1,2,0,1,1,4,2,2,0,0,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",29
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,0,0,1,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,2,0,0,1,0,0,0,1,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,1,3,1,0,1,0,0,0,1,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,1,0,0,0,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,1,1,0,0,0,0,0,0,"Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",31
+1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,1,2,2,0,0,1,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",2
+1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,0,0,1,2,3,1,0,1,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",2
+1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,2,0,0,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",2
+1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,2,1,1,0,0,0,0,0,0,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",2
+1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,2,2,1,0,0,0,0,0,1,"Aloe Vera (Kumari), Amla (Amalaki), Holy Basil (Tulsi), Honey (Madhu), Neem (Nimba), Turmeric (Haridra)",2
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,1,2,3,1,0,0,2,1,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,1,2,3,2,0,0,2,1,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,1,1,0,1,2,3,3,1,0,2,1,0,0,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,1,0,1,1,3,0,0,0,0,1,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,1,0,1,1,3,1,1,0,0,1,0,0,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Honey (Madhu), Triphala (Triphala), Turmeric (Haridra)",7
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,0,0,0,1,4,0,2,6,1,0,0,2,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,0,0,1,1,4,0,2,6,2,0,4,2,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,0,1,0,1,4,0,2,6,2,1,0,2,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,1,0,1,1,4,0,1,6,1,0,4,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,1,1,0,1,4,0,1,6,1,1,0,0,1,1,0,0,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,0,0,1,0,1,1,1,0,1,0,0,1,1,1,1,4,0,1,6,2,1,4,0,1,1,0,1,"Bishop's Weed (Ajwain), Coriander Seeds (Dhanyaka), Dry Ginger (Shunthi), Ginger (Ardraka), Honey (Madhu), Lemon (Nimbuka), Turmeric (Haridra)",25
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,1,2,3,2,1,0,2,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,1,1,0,1,2,3,3,1,0,2,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,1,1,3,0,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,1,1,0,1,1,3,1,0,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,1,0,1,1,3,1,1,0,0,1,0,0,0,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,1,1,0,1,1,3,2,1,0,0,1,0,0,1,"Amla (Amalaki), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Turmeric (Haridra)",19
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,2,0,2,2,5,1,0,0,2,1,0,1,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,2,0,2,2,5,2,0,0,2,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,2,0,2,2,5,2,2,0,2,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,1,0,1,2,0,2,1,5,1,0,0,0,1,0,1,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,1,1,0,2,0,2,1,5,1,2,0,0,1,0,1,0,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,0,1,1,0,0,0,0,0,0,1,0,0,1,1,1,2,0,2,1,5,2,2,0,0,1,0,1,1,"Amla (Amalaki), Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",6
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,1,3,1,0,0,1,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0,1,3,2,0,0,1,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,3,0,0,1,3,3,3,0,1,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,3,0,0,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,3,0,0,0,3,1,3,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,3,0,0,0,3,2,3,0,0,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali)",27
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,1,4,1,0,0,1,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,1,1,4,2,0,0,1,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,3,0,1,1,4,2,3,0,1,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,3,0,1,1,4,3,3,0,1,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,3,0,1,0,4,0,0,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",30
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,1,3,0,1,0,4,1,0,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,3,0,1,0,4,1,3,0,0,1,0,1,0,"Black Pepper (Maricha), Dry Ginger (Shunthi), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",30
+1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,3,0,1,0,4,2,3,0,0,1,0,1,1,"Black Pepper (Maricha), Dry Ginger (Shunthi), Ginger (Ardraka), Holy Basil (Tulsi), Honey (Madhu), Long Pepper (Pippali), Turmeric (Haridra)",28
